@@ -1,0 +1,8 @@
+# Lokalne varijable okruženja
+.env
+.env.*
+!.env.example
+
+# Datoteke operacijskog sustava
+.DS_Store
+Thumbs.db
